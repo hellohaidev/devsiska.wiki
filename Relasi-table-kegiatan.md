@@ -1,0 +1,1 @@
+Relasi tabel ref.Kegiatan dengan table TA.kegiatan
